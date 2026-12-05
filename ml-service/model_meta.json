@@ -1,0 +1,28 @@
+{
+  "features": [
+    "temp_dev",
+    "hum_dev",
+    "vib_ratio",
+    "shock_ratio",
+    "ethylene_ratio",
+    "weight_dev_pct",
+    "crate_open"
+  ],
+  "classes": [
+    "ENVIRONMENTAL_STRESS",
+    "HIGH_RISK",
+    "MECHANICAL_STRESS",
+    "NORMAL",
+    "SECURITY_EVENT"
+  ],
+  "feature_importances": {
+    "temp_dev": 0.1463,
+    "hum_dev": 0.1232,
+    "vib_ratio": 0.2311,
+    "shock_ratio": 0.0665,
+    "ethylene_ratio": 0.1791,
+    "weight_dev_pct": 0.0284,
+    "crate_open": 0.2253
+  },
+  "trained_rows": 30000
+}

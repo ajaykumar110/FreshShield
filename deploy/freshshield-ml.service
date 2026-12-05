@@ -1,0 +1,14 @@
+[Unit]
+Description=FreshShield ML service (FastAPI risk model)
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/freshshield/ml-service
+ExecStart=/opt/freshshield/ml-service/.venv/bin/python -m uvicorn app:app --host 127.0.0.1 --port 8000
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

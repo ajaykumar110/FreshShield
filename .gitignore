@@ -1,0 +1,32 @@
+# ---- secrets: never commit ----
+.env
+*.env
+env.production
+deploy/certs/
+deploy/backup-sydney/
+*.pem
+*.key
+*.crt
+
+# ---- dependencies / build output ----
+node_modules/
+.venv/
+venv/
+dist/
+__pycache__/
+*.pyc
+
+# ---- local data & deploy artifacts ----
+backend/data/
+deploy/stage/
+deploy/*.tar.gz
+
+# ---- large generated files ----
+*.zip
+*.mp4
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

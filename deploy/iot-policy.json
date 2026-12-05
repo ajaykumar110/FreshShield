@@ -1,0 +1,26 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": ["iot:Connect"],
+      "Resource": ["arn:aws:iot:REGION:ACCOUNT:client/freshshield-*"]
+    },
+    {
+      "Effect": "Allow",
+      "Action": ["iot:Subscribe"],
+      "Resource": [
+        "arn:aws:iot:REGION:ACCOUNT:topicfilter/freshshield/telemetry/*",
+        "arn:aws:iot:REGION:ACCOUNT:topicfilter/freshshield/command/*"
+      ]
+    },
+    {
+      "Effect": "Allow",
+      "Action": ["iot:Receive", "iot:Publish"],
+      "Resource": [
+        "arn:aws:iot:REGION:ACCOUNT:topic/freshshield/telemetry/*",
+        "arn:aws:iot:REGION:ACCOUNT:topic/freshshield/command/*"
+      ]
+    }
+  ]
+}

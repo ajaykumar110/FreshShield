@@ -1,0 +1,7 @@
+[
+  { "shipmentId": "FS-001", "deviceId": "ESP32-001", "foodType": "Avocado",    "crateIds": ["CRATE-001", "CRATE-002"] },
+  { "shipmentId": "FS-002", "deviceId": "ESP32-002", "foodType": "Banana",     "crateIds": ["CRATE-003", "CRATE-004"] },
+  { "shipmentId": "FS-003", "deviceId": "ESP32-003", "foodType": "Grapes",     "crateIds": ["CRATE-005", "CRATE-006"] },
+  { "shipmentId": "FS-004", "deviceId": "ESP32-004", "foodType": "Strawberry", "crateIds": ["CRATE-007", "CRATE-008"] },
+  { "shipmentId": "FS-005", "deviceId": "ESP32-005", "foodType": "Kiwi",       "crateIds": ["CRATE-009", "CRATE-010"] }
+]

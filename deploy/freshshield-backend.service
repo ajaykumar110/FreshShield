@@ -1,0 +1,15 @@
+[Unit]
+Description=FreshShield Node backend (REST API + IoT Core subscriber + Socket.IO)
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/freshshield/backend
+ExecStart=/usr/bin/node src/server.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
